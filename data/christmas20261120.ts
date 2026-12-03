@@ -50,7 +50,8 @@ export function applyChristmas20261120(item:EventArticle,lang:EventLang,slug:str
   const index=1;
   item.sections=item.sections.map(([title,body],i)=>i===index?[title,t.rink+' '+t.market] as const:[title,body] as const);
   if(!item.sectionLinks?.some(link=>link.section===index&&link.href===href))item.sectionLinks=[...(item.sectionLinks||[]),{section:index,text:'',label:t.link,href}];
-  item.dateModified=christmasModified;
+  // Do not roll back a newer, genuine editorial date when applying the 20 November corrections.
+  if(!item.dateModified||item.dateModified<christmasModified)item.dateModified=christmasModified;
  }
  if(slug==='venezia-a-novembre'){
   if(!item.sections.some(([heading])=>heading===t.novTitle)){
