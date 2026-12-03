@@ -67,7 +67,7 @@ const shared:Record<Priority2Slug,Partial<EventArticle>>={
     "fallbackImage": "/images/venezia.webp",
     "commonsQuery": "",
     "datePublished": "2026-11-16",
-    "dateModified": "2026-11-16"
+    "dateModified": "2026-12-03"
   },
   "fucina-degli-angeli-guggenheim-2026": {
     "slug": "fucina-degli-angeli-guggenheim-2026",
@@ -192,7 +192,7 @@ const localized:Record<EventLang,Record<Priority2Slug,Pick<EventArticle,'title'|
         ],
         [
           "Mostre da vedere a dicembre",
-          "Alla Collezione Peggy Guggenheim prosegue fino al 29 marzo 2027 Fucina degli Angeli, dedicata a Peggy Guggenheim e al vetro artistico del Novecento. Dal 4 dicembre la mostra Da cosa nasce cosa si trasferisce a Casermetta 9, Forte Marghera, fino al 9 maggio 2027. Il Museo M9 di Mestre propone anche PLAYERS fino al 14 febbraio 2027."
+          "Alla Collezione Peggy Guggenheim prosegue fino al 29 marzo 2027 Fucina degli Angeli, dedicata a Peggy Guggenheim e al vetro artistico del Novecento. Dal 4 dicembre la mostra Da cosa nasce cosa si trasferisce a Casermetta 9, Forte Marghera, fino al 9 maggio 2027. Il Museo M9 di Mestre propone anche PLAYERS fino al 14 febbraio 2027. Al Museo Fortuny, dal 2 dicembre 2026 al 19 gennaio 2027, il percorso «La modernità minoica di Creta» esplora le fonti archeologiche degli scialli Knossos di Mariano Fortuny nell’ambito di Grecia Express a Venezia."
         ],
         [
           "Musei aperti durante le feste",
@@ -322,7 +322,7 @@ const localized:Record<EventLang,Record<Priority2Slug,Pick<EventArticle,'title'|
         ],
         [
           "Exhibitions worth planning",
-          "The Peggy Guggenheim Collection hosts Fucina degli Angeli until 29 March 2027. From 4 December, Da cosa nasce cosa moves to Casermetta 9 at Forte Marghera until 9 May 2027. M9 Mestre also hosts PLAYERS until 14 February 2027."
+          "The Peggy Guggenheim Collection hosts Fucina degli Angeli until 29 March 2027. From 4 December, Da cosa nasce cosa moves to Casermetta 9 at Forte Marghera until 9 May 2027. M9 Mestre also hosts PLAYERS until 14 February 2027. Museo Fortuny also presents La “modernità minoica” di Creta from 2 December 2026 to 19 January 2027, exploring the Minoan sources of Mariano Fortuny’s Knossos shawls."
         ],
         [
           "Holiday museum openings",
@@ -450,7 +450,7 @@ const localized:Record<EventLang,Record<Priority2Slug,Pick<EventArticle,'title'|
         ],
         [
           "Aktuelle Ausstellungen",
-          "Die Peggy Guggenheim Collection zeigt Fucina degli Angeli bis zum 29. März 2027. Ab 4. Dezember zieht Da cosa nasce cosa in die Casermetta 9 im Forte Marghera, wo die Ausstellung bis zum 9. Mai 2027 läuft. M9 in Mestre zeigt PLAYERS bis 14. Februar 2027."
+          "Die Peggy Guggenheim Collection zeigt Fucina degli Angeli bis zum 29. März 2027. Ab 4. Dezember zieht Da cosa nasce cosa in die Casermetta 9 im Forte Marghera, wo die Ausstellung bis zum 9. Mai 2027 läuft. M9 in Mestre zeigt PLAYERS bis 14. Februar 2027. Im Museo Fortuny zeigt La “modernità minoica” di Creta vom 2. Dezember 2026 bis zum 19. Januar 2027 die minoischen Vorbilder der Knossos-Schals von Mariano Fortuny."
         ],
         [
           "Museen an Feiertagen",
@@ -578,7 +578,7 @@ const localized:Record<EventLang,Record<Priority2Slug,Pick<EventArticle,'title'|
         ],
         [
           "Expositions du mois",
-          "Fucina degli Angeli est présentée à la Collection Peggy Guggenheim jusqu'au 29 mars 2027. Da cosa nasce cosa s'installe à Casermetta 9, Forte Marghera, du 4 décembre au 9 mai 2027. À Mestre, PLAYERS continue au M9 jusqu'au 14 février 2027."
+          "Fucina degli Angeli est présentée à la Collection Peggy Guggenheim jusqu'au 29 mars 2027. Da cosa nasce cosa s'installe à Casermetta 9, Forte Marghera, du 4 décembre au 9 mai 2027. À Mestre, PLAYERS continue au M9 jusqu'au 14 février 2027. Au Museo Fortuny, le parcours La “modernità minoica” di Creta (du 2 décembre 2026 au 19 janvier 2027) explore les sources minoennes des châles Knossos de Mariano Fortuny."
         ],
         [
           "Musées pendant les fêtes",
@@ -706,7 +706,7 @@ const localized:Record<EventLang,Record<Priority2Slug,Pick<EventArticle,'title'|
         ],
         [
           "Exposiciones recomendadas",
-          "La Peggy Guggenheim Collection presenta Fucina degli Angeli hasta el 29 de marzo de 2027. Da cosa nasce cosa llega a Casermetta 9, Forte Marghera, el 4 de diciembre y continúa hasta el 9 de mayo de 2027. M9 de Mestre presenta PLAYERS hasta el 14 de febrero de 2027."
+          "La Peggy Guggenheim Collection presenta Fucina degli Angeli hasta el 29 de marzo de 2027. Da cosa nasce cosa llega a Casermetta 9, Forte Marghera, el 4 de diciembre y continúa hasta el 9 de mayo de 2027. M9 de Mestre presenta PLAYERS hasta el 14 de febrero de 2027. En el Museo Fortuny, La “modernità minoica” di Creta (del 2 de diciembre de 2026 al 19 de enero de 2027) explora las fuentes minoicas de los chales Knossos de Mariano Fortuny."
         ],
         [
           "Museos en festivos",
@@ -834,7 +834,7 @@ const localized:Record<EventLang,Record<Priority2Slug,Pick<EventArticle,'title'|
         ],
         [
           "值得关注的展览",
-          "佩吉·古根海姆美术馆的 Fucina degli Angeli 持续至2027年3月29日；Da cosa nasce cosa 从2026年12月4日至2027年5月9日在 Forte Marghera 的 Casermetta 9 展出。Mestre M9 的 PLAYERS 展览持续至2027年2月14日。"
+          "佩吉·古根海姆美术馆的 Fucina degli Angeli 持续至2027年3月29日；Da cosa nasce cosa 从2026年12月4日至2027年5月9日在 Forte Marghera 的 Casermetta 9 展出。Mestre M9 的 PLAYERS 展览持续至2027年2月14日。 Museo Fortuny 于2026年12月2日至2027年1月19日举办“La modernità minoica di Creta”展览路线，介绍 Mariano Fortuny 的 Knossos 披肩与克里特米诺斯艺术之间的联系。"
         ],
         [
           "节假日博物馆开放",
@@ -1039,10 +1039,13 @@ const linkLabels:Record<EventLang,Record<Priority2Slug,string[]>>={
   }
 };
 
+const fortunyJournalLinkIntro:Record<EventLang,string>={it:'Approfondisci: ',en:'Read more: ',de:'Mehr erfahren: ',fr:'En savoir plus : ',es:'Más información: ',zh:'详细介绍：'};
+
 export const journalPriority2Nov2026=Object.fromEntries((Object.keys(localized) as EventLang[]).map(lang=>[
  lang,Object.fromEntries((Object.keys(shared) as Priority2Slug[]).map(slug=>[
   slug,{...shared[slug],...localized[lang][slug],
     relatedLinks:shared[slug].relatedLinks?.map(([label,url],i)=>[linkLabels[lang][slug][i]||label,url] as const),
-    metaTitle:localized[lang][slug].metaTitle || (localized[lang][slug].title.length>74?localized[lang][slug].title.slice(0,71)+'…':localized[lang][slug].title)}
+    metaTitle:localized[lang][slug].metaTitle || (localized[lang][slug].title.length>74?localized[lang][slug].title.slice(0,71)+'…':localized[lang][slug].title),
+    ...(slug==='venezia-a-dicembre-2026'?{sectionLinks:[{section:2,text:fortunyJournalLinkIntro[lang],label:'Museo Fortuny',href:'/guide/musei-venezia/museo-fortuny'}]}:{})}
  ]))
 ])) as Record<EventLang,Record<Priority2Slug,EventArticle>>;

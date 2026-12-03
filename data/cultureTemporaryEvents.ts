@@ -9,6 +9,7 @@ export type CultureTemporaryEvent={
   title:string;
   start:string;
   end:string;
+  startDateTime?:string; // optional exact start time for individually scheduled talks
   type:CultureTemporaryEventType;
   officialUrl:string;
   summaryIt:string;
@@ -47,6 +48,77 @@ export const cultureTemporaryEvents:CultureTemporaryEvent[]=[
   {placeSlug:'ca-pesaro',title:'Livio Ceschin. Nel solco del tempo',start:'2026-11-06',end:'2027-02-09',type:'exhibition',officialUrl:'https://capesaro.visitmuve.it/mostra/livio-ceschin-nel-solco-del-tempo/',summaryIt:'Dal 6 novembre al 9 febbraio, sala 1 al primo piano di Ca’ Pesaro: 15 incisioni tra acqueforti e puntesecche, con matrici e schizzi, selezionate dal percorso grafico di 35 anni di Livio Ceschin. Ingresso con orario e biglietto ordinario del museo.',lastVerified:'2026-11-10'},
   {placeSlug:'ca-pesaro',title:'20–22/11/2026 · 20:00',start:'2026-11-20',end:'2026-11-22',type:'special-opening',officialUrl:'https://capesaro.visitmuve.it/avviso/apertura-prolungata-fino-alle-20-00-dal-20-al-22-novembre-2026/',summaryIt:'Dal 20 al 22 novembre 2026 Ca’ Pesaro prolunga eccezionalmente l’apertura fino alle 20:00, con ultimo ingresso alle 19:00. L’iniziativa accompagna gli ultimi giorni della mostra Jenny Saville a Ca’ Pesaro, visitabile fino a domenica 22 novembre.',summaries:{en:'From 20 to 22 November 2026, Ca’ Pesaro exceptionally extends opening hours until 20:00, with last admission at 19:00. The extended hours mark the final days of Jenny Saville a Ca’ Pesaro, on view through Sunday 22 November.',de:'Vom 20. bis 22. November 2026 verlängert Ca’ Pesaro die Öffnungszeit ausnahmsweise bis 20:00 Uhr; letzter Einlass ist um 19:00 Uhr. Die Sonderöffnung begleitet die letzten Tage der Ausstellung Jenny Saville a Ca’ Pesaro, die bis Sonntag, 22. November, zu sehen ist.',fr:'Du 20 au 22 novembre 2026, Ca’ Pesaro prolonge exceptionnellement son ouverture jusqu’à 20:00, avec dernière entrée à 19:00. Cette ouverture prolongée accompagne les derniers jours de l’exposition Jenny Saville a Ca’ Pesaro, visible jusqu’au dimanche 22 novembre.',es:'Del 20 al 22 de noviembre de 2026, Ca’ Pesaro amplía excepcionalmente su horario hasta las 20:00, con última entrada a las 19:00. La ampliación acompaña los últimos días de la exposición Jenny Saville a Ca’ Pesaro, visitable hasta el domingo 22 de noviembre.',zh:'2026年11月20日至22日，Ca’ Pesaro 将特别延长开放至20:00，最后入场时间为19:00。延长开放配合 Jenny Saville a Ca’ Pesaro 展览最后三天，展览于11月22日星期日结束。'},lastVerified:'2026-10-24'},
   {placeSlug:'ca-rezzonico',title:'Nel segno di Venezia. La donazione Alessandro Favaretto Rubelli',start:'2026-09-23',end:'2027-01-11',type:'exhibition',officialUrl:'https://carezzonico.visitmuve.it/mostra/nel-segno-di-venezia/',summaryIt:'Dal 23 settembre 2026 all’11 gennaio 2027 Ca’ Rezzonico presenta nel portego del primo piano 29 disegni di antichi maestri veneti donati da Alessandro Favaretto Rubelli alla città di Venezia. La mostra, curata da Alberto Craievich, comprende opere di Palma il Giovane, Luca Carlevarijs, Sebastiano Ricci, Canaletto e Giambattista Tiepolo.',summaries:{en:'From 23 September 2026 to 11 January 2027, Ca’ Rezzonico presents 29 drawings by old Venetian masters in the first-floor portego, donated to the city of Venice by Alessandro Favaretto Rubelli. Curated by Alberto Craievich, the exhibition includes works by Palma il Giovane, Luca Carlevarijs, Sebastiano Ricci, Canaletto and Giambattista Tiepolo.',de:'Vom 23. September 2026 bis 11. Januar 2027 zeigt Ca’ Rezzonico im Portego des ersten Stockwerks 29 Zeichnungen alter venezianischer Meister aus der Schenkung von Alessandro Favaretto Rubelli an die Stadt Venedig. Die von Alberto Craievich kuratierte Ausstellung umfasst Werke von Palma il Giovane, Luca Carlevarijs, Sebastiano Ricci, Canaletto und Giambattista Tiepolo.',fr:'Du 23 septembre 2026 au 11 janvier 2027, Ca’ Rezzonico présente dans le portego du premier étage 29 dessins de maîtres vénitiens anciens donnés à la ville de Venise par Alessandro Favaretto Rubelli. Organisée par Alberto Craievich, l’exposition réunit notamment Palma il Giovane, Luca Carlevarijs, Sebastiano Ricci, Canaletto et Giambattista Tiepolo.',es:'Del 23 de septiembre de 2026 al 11 de enero de 2027, Ca’ Rezzonico presenta en el portego de la primera planta 29 dibujos de antiguos maestros venecianos donados a la ciudad de Venecia por Alessandro Favaretto Rubelli. La exposición, comisariada por Alberto Craievich, incluye obras de Palma il Giovane, Luca Carlevarijs, Sebastiano Ricci, Canaletto y Giambattista Tiepolo.',zh:'2026年9月23日至2027年1月11日，Ca’ Rezzonico 在一层 portego 展出 Alessandro Favaretto Rubelli 捐赠给威尼斯市的29幅威尼斯古代大师素描。展览由 Alberto Craievich 策展，作品包括 Palma il Giovane、Luca Carlevarijs、Sebastiano Ricci、Canaletto 与 Giambattista Tiepolo。'},lastVerified:'2026-10-26'},
+  {
+    "placeSlug": "museo-fortuny",
+    "title": "La “modernità minoica” di Creta",
+    "start": "2026-12-02",
+    "end": "2027-01-19",
+    "type": "exhibition",
+    "officialUrl": "https://www.visitmuve.it/wp-content/uploads/2026/11/La-modernita-minoica-di-Creta-al-Museo-Fortuny.html",
+    "lastVerified": "2026-12-03",
+    "summaryIt": "Dal 2 dicembre 2026 al 19 gennaio 2027, il nuovo percorso La “modernità minoica” di Creta al secondo piano del Museo Fortuny esplora le origini archeologiche degli scialli Knossos di Mariano Fortuny. Nell’ambito del progetto Grecia Express a Venezia dell’Università Ca’ Foscari, l’esposizione mette in relazione moda, arte minoica e strumenti digitali. A cura di Ilaria Caloi. La gratuità degli incontri non si applica automaticamente al museo.",
+    "summaries": {
+      "en": "From 2 December 2026 to 19 January 2027, the second-floor exhibition La “modernità minoica” di Creta at Museo Fortuny explores the archaeological sources behind Mariano Fortuny’s Knossos shawls. Part of Ca’ Foscari University’s Grecia Express a Venezia project, it connects fashion, Minoan art and digital tools. Curated by Ilaria Caloi. Free lectures do not imply free museum admission.",
+      "de": "Vom 2. Dezember 2026 bis zum 19. Januar 2027 zeigt das Museo Fortuny im zweiten Stock La “modernità minoica” di Creta über die minoischen Vorbilder der Knossos-Schals von Mariano Fortuny. Das Projekt Grecia Express a Venezia der Universität Ca’ Foscari verbindet Mode, Archäologie und digitale Vermittlung. Kuratiert von Ilaria Caloi. Kostenlose Vorträge bedeuten nicht freien Museumseintritt.",
+      "fr": "Du 2 décembre 2026 au 19 janvier 2027, le Museo Fortuny présente au deuxième étage La “modernità minoica” di Creta, un parcours sur les sources archéologiques des châles Knossos de Mariano Fortuny. Le projet Grecia Express a Venezia de l’université Ca’ Foscari relie mode, art minoen et outils numériques. Commissariat d’Ilaria Caloi. La gratuité des conférences ne concerne pas automatiquement le musée.",
+      "es": "Del 2 de diciembre de 2026 al 19 de enero de 2027, el Museo Fortuny presenta en su segunda planta La “modernità minoica” di Creta, un recorrido por las fuentes arqueológicas de los chales Knossos de Mariano Fortuny. El proyecto Grecia Express a Venezia de la Universidad Ca’ Foscari conecta moda, arte minoico y tecnología digital. Comisariado por Ilaria Caloi. Las conferencias gratuitas no implican acceso gratuito al museo.",
+      "zh": "2026年12月2日至2027年1月19日，Museo Fortuny 二楼展出“La modernità minoica di Creta”，探索 Mariano Fortuny 的 Knossos 披肩所借鉴的米诺斯艺术。展览属于威尼斯 Ca’ Foscari 大学的 Grecia Express a Venezia 项目，结合时尚、考古艺术和数字技术，由 Ilaria Caloi 策划。免费讲座不代表免费参观博物馆。"
+    }
+  },
+  {
+    "placeSlug": "museo-fortuny",
+    "title": "Reliquia: the Minoan body and modern imagination",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "startDateTime": "2026-12-15T17:30:00+01:00",
+    "type": "special-event",
+    "officialUrl": "https://fortuny.visitmuve.it/evento/grecia-express-a-venezia/",
+    "summaryIt": "Grecia Express a Venezia: martedì 15 dicembre 2026, ore 17:30. Relatori: Céline Murphy (Università Ca’ Foscari Venezia). Partecipazione gratuita all’incontro, con prenotazione fino a esaurimento posti: fortuny@fmcvenezia.it, +39 041 5221977 (lun–ven, 8:00–16:00). L’incontro non costituisce apertura straordinaria dell’intero museo.",
+    "summaries": {
+      "en": "Grecia Express a Venezia lecture: Tuesday 15 December 2026 at 17:30. Speakers: Céline Murphy (Università Ca’ Foscari Venezia). Free lecture; advance booking required subject to availability: fortuny@fmcvenezia.it, +39 041 5221977 (Mon–Fri, 8:00–16:00). This is not a special opening of the full museum.",
+      "de": "Grecia Express a Venezia: Vortrag am Dienstag, 15. Dezember 2026, um 17:30 Uhr. Mit: Céline Murphy (Università Ca’ Foscari Venezia). Teilnahme kostenlos, Reservierung bis zur Platzerschöpfung: fortuny@fmcvenezia.it, +39 041 5221977 (Mo–Fr, 8:00–16:00). Keine Sonderöffnung des gesamten Museums.",
+      "fr": "Conférence Grecia Express a Venezia : mardi 15 décembre 2026 à 17 h 30. Avec : Céline Murphy (Università Ca’ Foscari Venezia). Participation gratuite sur réservation dans la limite des places disponibles : fortuny@fmcvenezia.it, +39 041 5221977 (lun–ven, 8 h–16 h). Cela ne constitue pas une ouverture exceptionnelle de tout le musée.",
+      "es": "Conferencia Grecia Express a Venezia: martes 15 de diciembre de 2026 a las 17:30. Ponentes: Céline Murphy (Università Ca’ Foscari Venezia). Gratuita, con reserva hasta completar aforo: fortuny@fmcvenezia.it, +39 041 5221977 (lun–vie, 8:00–16:00). No implica una apertura especial de todo el museo.",
+      "zh": "Grecia Express a Venezia 讲座：2026年12月15日（周二）17:30，主讲人：Céline Murphy (Università Ca’ Foscari Venezia)。讲座免费，须预约，名额有限：fortuny@fmcvenezia.it，+39 041 5221977（周一至周五 8:00–16:00）。这不表示博物馆全部展厅特别开放。"
+    },
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "placeSlug": "museo-fortuny",
+    "title": "Prima di Canova e Fortuny. Il dibattito antiquario in età moderna: reinterpretare l’antico tra Roma, Ferrara e Venezia",
+    "start": "2027-01-12",
+    "end": "2027-01-12",
+    "startDateTime": "2027-01-12T17:30:00+01:00",
+    "type": "special-event",
+    "officialUrl": "https://fortuny.visitmuve.it/evento/grecia-express-a-venezia/",
+    "summaryIt": "Grecia Express a Venezia: martedì 12 gennaio 2027, ore 17:30. Relatori: Cecilia Vicentini (Università e-Campus) e Federico Bulfone Gransinigh (Università G. d’Annunzio Chieti-Pescara). Partecipazione gratuita all’incontro, con prenotazione fino a esaurimento posti: fortuny@fmcvenezia.it, +39 041 5221977 (lun–ven, 8:00–16:00). L’incontro non costituisce apertura straordinaria dell’intero museo.",
+    "summaries": {
+      "en": "Grecia Express a Venezia lecture: Tuesday 12 January 2027 at 17:30. Speakers: Cecilia Vicentini (Università e-Campus) e Federico Bulfone Gransinigh (Università G. d’Annunzio Chieti-Pescara). Free lecture; advance booking required subject to availability: fortuny@fmcvenezia.it, +39 041 5221977 (Mon–Fri, 8:00–16:00). This is not a special opening of the full museum.",
+      "de": "Grecia Express a Venezia: Vortrag am Dienstag, 12. Januar 2027, um 17:30 Uhr. Mit: Cecilia Vicentini (Università e-Campus) e Federico Bulfone Gransinigh (Università G. d’Annunzio Chieti-Pescara). Teilnahme kostenlos, Reservierung bis zur Platzerschöpfung: fortuny@fmcvenezia.it, +39 041 5221977 (Mo–Fr, 8:00–16:00). Keine Sonderöffnung des gesamten Museums.",
+      "fr": "Conférence Grecia Express a Venezia : mardi 12 janvier 2027 à 17 h 30. Avec : Cecilia Vicentini (Università e-Campus) e Federico Bulfone Gransinigh (Università G. d’Annunzio Chieti-Pescara). Participation gratuite sur réservation dans la limite des places disponibles : fortuny@fmcvenezia.it, +39 041 5221977 (lun–ven, 8 h–16 h). Cela ne constitue pas une ouverture exceptionnelle de tout le musée.",
+      "es": "Conferencia Grecia Express a Venezia: martes 12 de enero de 2027 a las 17:30. Ponentes: Cecilia Vicentini (Università e-Campus) e Federico Bulfone Gransinigh (Università G. d’Annunzio Chieti-Pescara). Gratuita, con reserva hasta completar aforo: fortuny@fmcvenezia.it, +39 041 5221977 (lun–vie, 8:00–16:00). No implica una apertura especial de todo el museo.",
+      "zh": "Grecia Express a Venezia 讲座：2027年1月12日（周二）17:30，主讲人：Cecilia Vicentini (Università e-Campus) e Federico Bulfone Gransinigh (Università G. d’Annunzio Chieti-Pescara)。讲座免费，须预约，名额有限：fortuny@fmcvenezia.it，+39 041 5221977（周一至周五 8:00–16:00）。这不表示博物馆全部展厅特别开放。"
+    },
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "placeSlug": "museo-fortuny",
+    "title": "Piegoline: la Grecia rivisitata, tra pittura orientalista e abiti immortali",
+    "start": "2027-01-19",
+    "end": "2027-01-19",
+    "startDateTime": "2027-01-19T17:30:00+01:00",
+    "type": "special-event",
+    "officialUrl": "https://fortuny.visitmuve.it/evento/grecia-express-a-venezia/",
+    "summaryIt": "Grecia Express a Venezia: martedì 19 gennaio 2027, ore 17:30. Relatori: Stefania Portinari (Università Ca’ Foscari Venezia). Partecipazione gratuita all’incontro, con prenotazione fino a esaurimento posti: fortuny@fmcvenezia.it, +39 041 5221977 (lun–ven, 8:00–16:00). L’incontro non costituisce apertura straordinaria dell’intero museo.",
+    "summaries": {
+      "en": "Grecia Express a Venezia lecture: Tuesday 19 January 2027 at 17:30. Speakers: Stefania Portinari (Università Ca’ Foscari Venezia). Free lecture; advance booking required subject to availability: fortuny@fmcvenezia.it, +39 041 5221977 (Mon–Fri, 8:00–16:00). This is not a special opening of the full museum.",
+      "de": "Grecia Express a Venezia: Vortrag am Dienstag, 19. Januar 2027, um 17:30 Uhr. Mit: Stefania Portinari (Università Ca’ Foscari Venezia). Teilnahme kostenlos, Reservierung bis zur Platzerschöpfung: fortuny@fmcvenezia.it, +39 041 5221977 (Mo–Fr, 8:00–16:00). Keine Sonderöffnung des gesamten Museums.",
+      "fr": "Conférence Grecia Express a Venezia : mardi 19 janvier 2027 à 17 h 30. Avec : Stefania Portinari (Università Ca’ Foscari Venezia). Participation gratuite sur réservation dans la limite des places disponibles : fortuny@fmcvenezia.it, +39 041 5221977 (lun–ven, 8 h–16 h). Cela ne constitue pas une ouverture exceptionnelle de tout le musée.",
+      "es": "Conferencia Grecia Express a Venezia: martes 19 de enero de 2027 a las 17:30. Ponentes: Stefania Portinari (Università Ca’ Foscari Venezia). Gratuita, con reserva hasta completar aforo: fortuny@fmcvenezia.it, +39 041 5221977 (lun–vie, 8:00–16:00). No implica una apertura especial de todo el museo.",
+      "zh": "Grecia Express a Venezia 讲座：2027年1月19日（周二）17:30，主讲人：Stefania Portinari (Università Ca’ Foscari Venezia)。讲座免费，须预约，名额有限：fortuny@fmcvenezia.it，+39 041 5221977（周一至周五 8:00–16:00）。这不表示博物馆全部展厅特别开放。"
+    },
+    "lastVerified": "2026-12-03"
+  },
   {placeSlug:'museo-fortuny',title:'Erwin Wurm. Dreamers',start:'2026-05-06',end:'2026-11-22',type:'exhibition',officialUrl:'https://fortuny.visitmuve.it/mostre/',summaryIt:'La prima ampia monografica italiana dedicata allo scultore austriaco Erwin Wurm negli spazi del Museo Fortuny.',lastVerified:'2026-10-23'},
   {placeSlug:'museo-fortuny',title:'20–22/11/2026 · 20:00',start:'2026-11-20',end:'2026-11-22',type:'special-opening',officialUrl:'https://fortuny.visitmuve.it/avviso/apertura-speciale-fino-alle-20-00-dal-20-al-22-novembre-2026/',summaryIt:'Per gli ultimi giorni della mostra Erwin Wurm. Dreamers, il Museo Fortuny resterà aperto fino alle 20:00 nelle giornate del 20, 21 e 22 novembre 2026. L’ultimo ingresso sarà consentito alle 19:00.',summaries:{en:'For the final days of Erwin Wurm. Dreamers, Museo Fortuny will remain open until 20:00 on 20, 21 and 22 November 2026. Last admission is at 19:00.',de:'An den letzten Tagen der Ausstellung Erwin Wurm. Dreamers bleibt das Museo Fortuny am 20., 21. und 22. November 2026 bis 20:00 Uhr geöffnet. Letzter Einlass ist um 19:00 Uhr.',fr:'Pour les derniers jours de l’exposition Erwin Wurm. Dreamers, le Museo Fortuny restera ouvert jusqu’à 20:00 les 20, 21 et 22 novembre 2026. La dernière entrée est à 19:00.',es:'Durante los últimos días de la exposición Erwin Wurm. Dreamers, el Museo Fortuny permanecerá abierto hasta las 20:00 los días 20, 21 y 22 de noviembre de 2026. La última entrada será a las 19:00.',zh:'为配合 Erwin Wurm. Dreamers 展览最后几天，Museo Fortuny 将于2026年11月20、21和22日延长开放至20:00，最后入场时间为19:00。'},lastVerified:'2026-10-24'},
   {placeSlug:'palazzo-mocenigo',title:'LE TARBOUCHE. Quando un accessorio diventa simbolo',start:'2026-05-19',end:'2026-11-08',type:'exhibition',officialUrl:'https://mocenigo.visitmuve.it/mostre/',summaryIt:'Una mostra dedicata al tarbouche come accessorio capace di raccontare identità, moda e trasformazioni culturali.',lastVerified:'2026-10-23'},

@@ -283,7 +283,7 @@ export const culturePlaces:CulturePlace[] = [
     "booking": "recommended",
     "officialUrl": "https://fortuny.visitmuve.it/informazioni-pratiche/",
     "mapsQuery": "Museo Fortuny, Venezia, Italia",
-    "lastModified": "2026-11-23"
+    "lastModified": "2026-12-03"
   },
   {
     "slug": "palazzo-mocenigo",
