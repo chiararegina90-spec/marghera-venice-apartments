@@ -16,6 +16,14 @@ const resultsUi:Record<GlassWeekContent['lang'],{title:string;text:string}>={
  zh:{title:'第十届官方奖项',text:'2026年评审结果中，Fondazione di Venezia 奖授予展览 Shape of Silence. Tanja Pak；Arterìa 奖授予 Marzena Krzeminska 的 Emotion；Boldizsár Lukácsi 凭 Crystal Charge 获得 The Studio – Corning Museum of Glass 奖。主办方还向其他项目颁发了特别提名与特别认可。'}
 };
 
+const editionEnded:Record<GlassWeekContent['lang'],{title:string;text:string}>={
+ it:{title:'Edizione 2026 conclusa',text:'Il festival si è svolto dal 12 al 20 settembre 2026. Questa pagina conserva il programma e il bilancio dell’edizione: le attività elencate non sono prenotabili per il 2026.'},
+ en:{title:'2026 edition ended',text:'The festival took place from 12 to 20 September 2026. This page is an archive of the programme and its outcomes; the 2026 events are no longer bookable.'},
+ de:{title:'Ausgabe 2026 beendet',text:'Das Festival fand vom 12. bis 20. September 2026 statt. Diese Seite dokumentiert das damalige Programm und seine Ergebnisse; Veranstaltungen von 2026 können nicht mehr gebucht werden.'},
+ fr:{title:'Édition 2026 terminée',text:'Le festival s’est déroulé du 12 au 20 septembre 2026. Cette page conserve le programme et le bilan de l’édition ; les rendez-vous de 2026 ne sont plus réservables.'},
+ es:{title:'Edición 2026 finalizada',text:'El festival se celebró del 12 al 20 de septiembre de 2026. Esta página conserva el programa y sus resultados; los eventos de 2026 ya no se pueden reservar.'},
+ zh:{title:'2026年活动已结束',text:'第十届玻璃周已于2026年9月12日至20日举行。本页保留当年的活动信息和成果，2026年的活动已无法预约。'}
+};
 export default function GlassWeek2026Article({data}:{data:GlassWeekContent}){
   return <>
     <Header lang={data.lang}/>
@@ -37,6 +45,10 @@ export default function GlassWeek2026Article({data}:{data:GlassWeekContent}){
 
         <section className="py-20">
           <div className="mx-auto max-w-4xl px-5 lg:px-8">
+            <div role="note" className="mb-9 rounded-2xl border border-gold/40 bg-cream p-5 text-navy">
+              <p className="font-bold">{editionEnded[data.lang].title}</p>
+              <p className="mt-2 leading-7">{editionEnded[data.lang].text}</p>
+            </div>
             <p className="font-serif text-3xl leading-relaxed text-navy">{data.lead}</p>
             <div className="mt-14 space-y-12">
               {data.sections.map((section,i)=><section key={section.title} className="editorial-section-row grid grid-cols-[34px_1fr] gap-3 sm:grid-cols-[42px_1fr] sm:gap-4">

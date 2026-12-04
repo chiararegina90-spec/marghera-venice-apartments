@@ -45,14 +45,14 @@ export const glassWeek2026:Record<GlassWeekLang,GlassWeekContent>={
   it:{
     lang:'it',
     seoTitle:'The Venice Glass Week 2026: eventi, Murano e cosa vedere',
-    metaDescription:'The Venice Glass Week 2026 si svolge dal 12 al 20 settembre con oltre 200 eventi; Murano Illumina il Mondo continua in Piazza San Marco fino al 1° novembre.',
+    metaDescription:"The Venice Glass Week 2026 si è svolta dal 12 al 20 settembre con oltre 200 eventi. Edizione conclusa, premi e guida agli appuntamenti a Murano.",
     primaryKeyword:'The Venice Glass Week 2026',
     h1:'The Venice Glass Week 2026: eventi, Murano e cosa vedere',
     category:'Arte & Cultura',
     eventDate:'12–20 SETTEMBRE 2026',
     imageAlt:'The Venice Glass Week 2026, festival del vetro tra Venezia e Murano',
     heroSubtitle:'Dal 12 al 20 settembre: oltre 200 appuntamenti dedicati al vetro di Murano, tra mostre, fornaci, HUB e installazioni nel cuore di Venezia.',
-    lead:'Se stai cercando cosa fare a Venezia a settembre, The Venice Glass Week 2026 è uno degli appuntamenti più interessanti per entrare nel mondo del vetro di Murano: nove giorni di eventi tra Venezia, Mestre e l’isola dove questa tradizione continua a vivere ogni giorno.',
+    lead:"The Venice Glass Week 2026 si è svolta dal 12 al 20 settembre tra Venezia, Mestre e Murano. In questa guida trovi le mostre, i laboratori, i protagonisti e i risultati della decima edizione, ormai conclusa.",
     sections:[
       {title:'La decima edizione: 12–20 settembre 2026',text:'Nato nel 2017 per celebrare, sostenere e promuovere l’arte del vetro, il festival raggiunge nel 2026 la decima edizione. Gli appuntamenti si distribuiscono tra Venezia, Mestre e Murano, trasformando il viaggio in un percorso tra patrimonio storico, ricerca contemporanea e lavorazione artigianale.'},
       {title:'Oltre 200 eventi tra Venezia, Mestre e Murano',text:'L’edizione 2026 annuncia oltre 200 appuntamenti, il programma più ampio dalla nascita del festival: mostre, installazioni, talk, visite guidate, workshop, dimostrazioni e iniziative speciali. Per chi visita Venezia a settembre significa poter scegliere tra esperienze molto diverse, senza dover seguire l’intero calendario.'},
@@ -86,13 +86,13 @@ export const glassWeek2026:Record<GlassWeekLang,GlassWeekContent>={
   en:{
     lang:'en',
     seoTitle:'The Venice Glass Week 2026 | Murano Events & Visitor Guide',
-    metaDescription:'The Venice Glass Week 2026 runs 12–20 September with 200+ events; Murano Illumina il Mondo continues in St Mark’s Square until 1 November.',
+    metaDescription:"The Venice Glass Week 2026 took place 12–20 September with over 200 events. Review its programme, Murano highlights and award winners.",
     primaryKeyword:'The Venice Glass Week 2026',
     h1:'The Venice Glass Week 2026: Murano events and visitor guide',
     category:'Art & Culture',eventDate:'12–20 SEPTEMBER 2026',
     imageAlt:'The Venice Glass Week 2026, a Venice glass festival with events in Murano',
     heroSubtitle:'More than 200 events across Venice, Mestre and Murano, from contemporary glass art to furnaces, studios and the festival’s flagship installation.',
-    lead:'For travellers looking for things to do in Venice in September, The Venice Glass Week 2026 is a rare chance to experience Murano glass beyond shop windows: nine days of exhibitions, workshops and glassmaking events spread across Venice, Mestre and Murano.',
+    lead:"The Venice Glass Week 2026 took place from 12 to 20 September across Venice, Mestre and Murano. This archive explores its exhibitions, workshops, glassmaking demonstrations and award winners; the 2026 programme has ended.",
     sections:[
       {title:'The tenth edition: 12–20 September 2026',text:'Founded in 2017 to celebrate, support and promote glassmaking, The Venice Glass Week reaches its tenth edition in 2026. Events take place across Venice, Mestre and Murano, connecting historic craft with contemporary art, design and new approaches to glass.'},
       {title:'More than 200 Venice glass events',text:'The 2026 edition announces more than 200 events, the festival’s richest programme to date, including exhibitions, installations, talks, guided visits, workshops, demonstrations and special projects. You do not need to cover everything: the best approach is to choose a few events that fit your Venice itinerary.'},
@@ -119,13 +119,13 @@ export const glassWeek2026:Record<GlassWeekLang,GlassWeekContent>={
   de:{
     lang:'de',
     seoTitle:'The Venice Glass Week 2026 | Murano, Glaskunst & Venedig',
-    metaDescription:'The Venice Glass Week 2026 läuft vom 12.–20. September mit über 200 Events; Murano Illumina il Mondo bleibt bis 1. November am Markusplatz.',
+    metaDescription:"The Venice Glass Week 2026 fand vom 12. bis 20. September mit über 200 Veranstaltungen statt. Rückblick auf Murano, Programm und Preise.",
     primaryKeyword:'The Venice Glass Week 2026',
     h1:'The Venice Glass Week 2026: Murano, Glaskunst und Venedig im September',
     category:'Kunst & Kultur',eventDate:'12.–20. SEPTEMBER 2026',
     imageAlt:'The Venice Glass Week 2026 mit Murano Glaskunst und Veranstaltungen in Venedig',
     heroSubtitle:'Über 200 Veranstaltungen zwischen Venedig, Mestre und Murano – von zeitgenössischer Glaskunst bis zu Werkstätten, Glasbläsereien und Lichtinstallationen.',
-    lead:'Wer Venedig im September besucht und Murano Glas nicht nur in Schaufenstern sehen möchte, findet während The Venice Glass Week 2026 besonders viele Möglichkeiten: neun Tage mit Ausstellungen, Werkstätten, Vorführungen und Glaskunst in Venedig, Mestre und auf Murano.',
+    lead:"The Venice Glass Week 2026 fand vom 12. bis 20. September in Venedig, Mestre und Murano statt. Dieser Rückblick stellt die Ausstellungen, Werkstätten, Glaskunst und Ergebnisse der abgeschlossenen zehnten Ausgabe vor.",
     sections:[
       {title:'Die zehnte Ausgabe: 12.–20. September 2026',text:'The Venice Glass Week wurde 2017 gegründet, um die Glaskunst zu feiern, zu fördern und sichtbar zu machen. 2026 findet die zehnte Ausgabe in Venedig, Mestre und Murano statt und verbindet handwerkliche Tradition mit internationaler Kunst, Design und zeitgenössischer Forschung.'},
       {title:'Über 200 Veranstaltungen in Venedig und Murano',text:'Für 2026 sind mehr als 200 Veranstaltungen angekündigt – das umfangreichste Programm seit Beginn des Festivals. Dazu gehören Ausstellungen, Installationen, Talks, Führungen, Workshops, Vorführungen und Sonderprojekte. Für Reisende ist eine kleine Auswahl nach Stadtteil meist sinnvoller als ein möglichst voller Tagesplan.'},
@@ -147,9 +147,9 @@ export const glassWeek2026:Record<GlassWeekLang,GlassWeekContent>={
     relatedEyebrow:'Venedig im September',relatedTitle:'Das könnte Sie auch interessieren',homoFaberLabel:'Homo Faber 2026',homoFaberHref:'/de/journal/homo-faber-2026',biennaleLabel:'Biennale Arte 2026',biennaleHref:'/de/journal/biennale-di-venezia',backLabel:'Zurück zum Journal',journalHref:'/de/journal',homeLabel:'Startseite',homeHref:'/de',journalLabel:'Journal'
   },
   fr:{
-    lang:'fr',seoTitle:'The Venice Glass Week 2026 | Murano, événements et visites',metaDescription:'The Venice Glass Week 2026 se tient du 12 au 20 septembre avec plus de 200 événements ; Murano Illumina il Mondo continue jusqu’au 1er novembre.',primaryKeyword:'The Venice Glass Week 2026',
+    lang:'fr',seoTitle:'The Venice Glass Week 2026 | Murano, événements et visites',metaDescription:"The Venice Glass Week 2026 s’est déroulée du 12 au 20 septembre avec plus de 200 événements. Retour sur Murano, le programme et les prix.",primaryKeyword:'The Venice Glass Week 2026',
     h1:'The Venice Glass Week 2026 : Murano, art verrier et idées de visite',category:'Art & Culture',eventDate:'12–20 SEPTEMBRE 2026',imageAlt:'The Venice Glass Week 2026, festival du verre à Venise et événements à Murano',heroSubtitle:'Plus de 200 rendez-vous entre Venise, Mestre et Murano, des ateliers verriers aux installations contemporaines et au grand projet de la place Saint-Marc.',
-    lead:'Pour qui cherche que faire à Venise en septembre, The Venice Glass Week 2026 permet de découvrir le verre de Murano bien au-delà des boutiques : neuf jours d’expositions, d’ateliers, de démonstrations et d’événements à Venise, Mestre et sur l’île de Murano.',
+    lead:"The Venice Glass Week 2026 s’est tenue du 12 au 20 septembre à Venise, Mestre et Murano. Cette page d’archives revient sur les expositions, ateliers, démonstrations et prix de la dixième édition, désormais terminée.",
     sections:[
       {title:'La dixième édition : du 12 au 20 septembre 2026',text:'Créée en 2017 pour célébrer, soutenir et promouvoir l’art verrier, The Venice Glass Week fête sa dixième édition en 2026. Les événements se déploient à Venise, Mestre et Murano, entre savoir-faire historique, design international et création contemporaine.'},
       {title:'Plus de 200 événements à Venise et Murano',text:'L’édition 2026 annonce plus de 200 rendez-vous, le programme le plus riche depuis la création du festival : expositions, installations, conférences, visites guidées, ateliers, démonstrations et projets spéciaux. Pour un séjour, mieux vaut sélectionner quelques événements par quartier plutôt que vouloir tout voir.'},
@@ -167,9 +167,9 @@ export const glassWeek2026:Record<GlassWeekLang,GlassWeekContent>={
     muranoCta:'Vous prévoyez une journée à Murano ? Lisez notre guide complet de l’île. →',muranoHref:'/fr/guide/murano',tipLabel:'Conseil Marghera Venice Apartments',tip:'Consultez le programme la veille et regroupez les événements par quartier. Vous passerez moins de temps dans les transports entre Venise et Murano et davantage dans les expositions, ateliers et démonstrations.',officialLabel:'Informations officielles',officialNote:'Le programme en ligne peut encore être mis à jour. Horaires, réservations, conditions d’entrée et modalités propres à chaque événement peuvent changer : consultez toujours le site officiel avant la visite.',officialButton:'The Venice Glass Week – site officiel',officialHref:'https://theveniceglassweek.com/en/',relatedEyebrow:'Venise en septembre',relatedTitle:'À découvrir également',homoFaberLabel:'Homo Faber 2026',homoFaberHref:'/fr/journal/homo-faber-2026',biennaleLabel:'Biennale Arte 2026',biennaleHref:'/fr/journal/biennale-di-venezia',backLabel:'Retour au Journal',journalHref:'/fr/journal',homeLabel:'Accueil',homeHref:'/fr',journalLabel:'Journal'
   },
   es:{
-    lang:'es',seoTitle:'The Venice Glass Week 2026 | Murano, eventos y qué ver',metaDescription:'The Venice Glass Week 2026 se celebra del 12 al 20 de septiembre con más de 200 eventos; Murano Illumina il Mondo continúa hasta el 1 de noviembre.',primaryKeyword:'The Venice Glass Week 2026',
+    lang:'es',seoTitle:'The Venice Glass Week 2026 | Murano, eventos y qué ver',metaDescription:"The Venice Glass Week 2026 se celebró del 12 al 20 de septiembre con más de 200 eventos. Resumen del programa, Murano y premios.",primaryKeyword:'The Venice Glass Week 2026',
     h1:'The Venice Glass Week 2026: Murano, eventos y qué ver',category:'Arte y Cultura',eventDate:'12–20 SEPTIEMBRE 2026',imageAlt:'The Venice Glass Week 2026, festival del vidrio en Venecia y eventos en Murano',heroSubtitle:'Más de 200 citas entre Venecia, Mestre y Murano, desde talleres y hornos de vidrio hasta instalaciones contemporáneas en pleno centro de la ciudad.',
-    lead:'Si buscas qué hacer en Venecia en septiembre, The Venice Glass Week 2026 es una oportunidad para conocer el vidrio de Murano más allá de las tiendas: nueve días de exposiciones, talleres, demostraciones y eventos repartidos entre Venecia, Mestre y la isla de Murano.',
+    lead:"The Venice Glass Week 2026 se celebró del 12 al 20 de septiembre en Venecia, Mestre y Murano. Esta guía de archivo recuerda las exposiciones, talleres, demostraciones y premios de su décima edición, ya finalizada.",
     sections:[
       {title:'La décima edición: 12–20 de septiembre de 2026',text:'Creado en 2017 para celebrar, apoyar y promover el arte del vidrio, el festival llega en 2026 a su décima edición. Las actividades se desarrollan en Venecia, Mestre y Murano y conectan la tradición artesanal con el diseño internacional y la creación contemporánea.'},
       {title:'Más de 200 eventos en Venecia y Murano',text:'La edición 2026 anuncia más de 200 actividades, el programa más amplio desde el nacimiento del festival: exposiciones, instalaciones, charlas, visitas guiadas, talleres, demostraciones y proyectos especiales. Para un viajero resulta más útil escoger algunos eventos por zona que intentar seguir todo el calendario.'},
@@ -186,9 +186,9 @@ export const glassWeek2026:Record<GlassWeekLang,GlassWeekContent>={
     planTitle:'Cómo organizar la visita',planText:'Los eventos se reparten entre Venecia, Mestre y Murano. Consulta el programa del día, agrupa las actividades por zona y comprueba si necesitan reserva. Si Murano es una prioridad, dedica al menos media jornada a la isla en lugar de convertirla en una visita rápida.',muranoCta:'¿Quieres dedicar un día a Murano? Lee nuestra guía completa de la isla. →',muranoHref:'/es/guide/murano',tipLabel:'Consejo de Marghera Venice Apartments',tip:'Consulta el programa la noche anterior y agrupa los eventos por zona. Así perderás menos tiempo desplazándote entre Venecia y Murano y podrás disfrutar más de talleres, demostraciones y exposiciones.',officialLabel:'Información oficial',officialNote:'El programa online todavía puede recibir actualizaciones. Horarios, reservas, condiciones de entrada y normas de cada evento pueden cambiar; revisa siempre la web oficial antes de la visita.',officialButton:'The Venice Glass Week – sitio oficial',officialHref:'https://theveniceglassweek.com/en/',relatedEyebrow:'Venecia en septiembre',relatedTitle:'También te puede interesar',homoFaberLabel:'Homo Faber 2026',homoFaberHref:'/es/journal/homo-faber-2026',biennaleLabel:'Biennale Arte 2026',biennaleHref:'/es/journal/biennale-di-venezia',backLabel:'Volver al Journal',journalHref:'/es/journal',homeLabel:'Inicio',homeHref:'/es',journalLabel:'Journal'
   },
   zh:{
-    lang:'zh',seoTitle:'The Venice Glass Week 2026｜威尼斯玻璃周与穆拉诺旅行指南',metaDescription:'2026 The Venice Glass Week 于9月12日至20日举行，活动超过200场；Murano Illumina il Mondo 将在 Piazza San Marco 持续至11月1日。',primaryKeyword:'威尼斯玻璃周2026',
+    lang:'zh',seoTitle:'The Venice Glass Week 2026｜威尼斯玻璃周与穆拉诺旅行指南',metaDescription:"2026年威尼斯玻璃周于9月12日至20日举行，活动超过200场。回顾穆拉诺、展览亮点及获奖作品。",primaryKeyword:'威尼斯玻璃周2026',
     h1:'The Venice Glass Week 2026：威尼斯玻璃周与穆拉诺看点',category:'艺术与文化',eventDate:'2026年9月12日–20日',imageAlt:'The Venice Glass Week 2026 威尼斯玻璃周与穆拉诺玻璃艺术活动',heroSubtitle:'九天内有200多场活动分布在威尼斯、梅斯特雷和穆拉诺岛，从玻璃工作室、熔炉到当代艺术装置都能看到。',
-    lead:'如果你正在计划9月去威尼斯，The Venice Glass Week 2026（威尼斯玻璃周2026）很适合加入行程。它让游客不只在商店里看穆拉诺玻璃，而是进入展览、工作室和穆拉诺岛的玻璃制作现场，了解这门手艺今天如何继续发展。',
+    lead:"2026年9月12日至20日，第十届威尼斯玻璃周在威尼斯、梅斯特雷和穆拉诺举行。本页回顾已经结束的展览、工作坊、玻璃制作活动与获奖成果，不再作为报名指南。",
     sections:[
       {title:'第十届：2026年9月12日至20日',text:'The Venice Glass Week 创办于2017年，目的是推广和支持玻璃艺术。2026年迎来第十届，活动分布在威尼斯、梅斯特雷和穆拉诺岛，把传统玻璃工艺、国际设计与当代艺术放在同一条旅行路线中。'},
       {title:'200多场威尼斯九月活动',text:'2026年公布的活动超过200场，是历届规模最大的一次，包括展览、装置、讲座、导览、工作坊和现场演示。游客不必追完整个日程，更适合按照区域和兴趣挑选少量重点活动。'},
