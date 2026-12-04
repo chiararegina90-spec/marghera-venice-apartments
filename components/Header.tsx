@@ -108,7 +108,7 @@ function DesktopDropdown({group}:{group:NavGroup}){
         trigger.current?.focus();
       }
     }}>
-    <button ref={trigger} type="button" className="inline-flex items-center gap-1.5 whitespace-nowrap py-7 text-[12px] text-white/90 transition hover:text-gold" aria-haspopup="true" aria-expanded={expanded} aria-controls={contentId} onClick={()=>setExpanded(current=>!current)}>
+    <button ref={trigger} type="button" className="inline-flex items-center gap-1.5 whitespace-nowrap py-7 text-[12px] text-white/90 transition hover:text-gold" aria-haspopup="true" aria-expanded={expanded} aria-controls={contentId} onClick={()=>setExpanded(true)}>
       {group.label}<span aria-hidden="true" className="text-[10px] text-gold">▾</span>
     </button>
     <div id={contentId} className={`absolute left-1/2 top-[calc(100%-7px)] z-50 w-60 -translate-x-1/2 rounded-2xl border border-white/10 bg-navy p-2 shadow-2xl ring-1 ring-black/10 transition duration-150 ${expanded?'visible translate-y-0 opacity-100':'invisible translate-y-2 opacity-0'}`}>
