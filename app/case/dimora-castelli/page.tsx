@@ -117,7 +117,7 @@ export default function DimoraCastelli() {
           <p className="text-xs font-black uppercase tracking-[.22em] text-gold">La casa che si adatta ai tuoi ritmi</p>
           <h2 className="mt-3 font-serif text-4xl sm:text-5xl text-navy">Pratica, silenziosa e circondata dal verde</h2>
           <div className="mt-8 space-y-6 text-lg text-slate-600">
-            <p><strong className="text-navy">Accesso semplice.</strong> La casa si trova al piano terra rialzato: una soluzione comoda per chi ha difficoltà motorie, viaggia con passeggini oppure porta valigie grandi e pesanti.</p>
+            <p><strong className="text-navy">Accesso al piano terra rialzato.</strong> Se viaggi con un passeggino o hai esigenze specifiche di mobilità, contattaci prima di prenotare per verificare la presenza di gradini e le modalità di accesso dall’esterno.</p>
             <p><strong className="text-navy">Finestre sul verde.</strong> L'edificio è circondato dalla vegetazione e tutte le finestre sono dotate di zanzariere, così puoi arieggiare gli ambienti anche nelle sere estive.</p>
             <p><strong className="text-navy">Clima sempre ideale.</strong> L'impianto centralizzato si controlla da un pratico pannello all'ingresso e funziona anche come pompa di calore.</p>
             <p><strong className="text-navy">Cucina completa.</strong> Uno spazio funzionale per una colazione tranquilla o una cena dopo una giornata trascorsa a Venezia.</p>

@@ -3,9 +3,17 @@ import {bookingLabel,cultureAccessLabel,culturePetsLabel,cultureUi,hoursLabel,pr
 import {cultureTemporaryEventsFor,cultureTemporaryLabels} from '@/data/cultureTemporaryEvents';
 
 const verifiedPrefix:Record<CultureLang,string>={it:'Ultimo controllo editoriale',en:'Last editorial check',de:'Letzte redaktionelle Prüfung',fr:'Dernière vérification éditoriale',es:'Última revisión editorial',zh:'最后编辑核查'};
+const notDated:Record<CultureLang,string>={
+ it:'Per orari, prezzi e accessibilità aggiornati, consulta la fonte ufficiale prima della visita.',
+ en:'For current hours, prices and accessibility, check the official source before visiting.',
+ de:'Aktuelle Öffnungszeiten, Preise und Barrierefreiheit bitte vor dem Besuch auf der offiziellen Website prüfen.',
+ fr:'Pour les horaires, tarifs et conditions d’accès à jour, consultez la source officielle avant la visite.',
+ es:'Consulta la fuente oficial antes de la visita para horarios, precios y accesibilidad actualizados.',
+ zh:'参观前请查看官方来源，确认最新开放时间、票价及无障碍信息。'
+};
 const locale:Record<CultureLang,string>={it:'it-IT',en:'en-GB',de:'de-DE',fr:'fr-FR',es:'es-ES',zh:'zh-CN'};
 function verifiedLabel(place:CulturePlace,lang:CultureLang){
- if(!place.lastVerified)return cultureUi[lang].updated;
+ if(!place.lastVerified)return notDated[lang];
  const [y,m,d]=place.lastVerified.split('-').map(Number);
  const date=new Intl.DateTimeFormat(locale[lang],{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Rome'}).format(new Date(Date.UTC(y,m-1,d,12)));
  return `${verifiedPrefix[lang]}: ${date}`;

@@ -37,7 +37,7 @@ export default function CultureDirectory({places,lang,scope}:{places:CulturePlac
      <div className="mt-10 md:hidden">
        <p className="mb-2 text-xs font-black uppercase tracking-[.18em] text-gold">{ui.quick}</p>
        <div className="divide-y divide-[#e1d8ca] border-y border-[#e1d8ca]">
-         {groups.map(group=><details key={group.id} className="culture-category group">
+         {groups.map(group=><details key={group.id} open={Boolean(q)&&baseFiltered.length===1&&group.items.length===1} className="culture-category group">
            <summary className="flex cursor-pointer list-none items-center gap-4 py-5">
              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#f2e8d6] text-xl">{group.emoji}</div>
              <div className="min-w-0 flex-1"><div className="flex items-center justify-between gap-3"><h2 className="font-serif text-[1.55rem] font-semibold leading-tight text-navy">{group.title}</h2><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#ddd5c8] bg-white text-lg text-[#8a682f] transition duration-200 group-open:rotate-180">⌄</span></div><p className="mt-1 text-xs font-bold uppercase tracking-[.12em] text-gold">{group.items.length} {group.items.length===1?ui.place:ui.places}</p></div>

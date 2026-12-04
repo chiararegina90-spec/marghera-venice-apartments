@@ -117,7 +117,7 @@ export default function DimoraCastelli() {
           <p className="text-xs font-black uppercase tracking-[.22em] text-gold">Designed around your pace</p>
           <h2 className="mt-3 font-serif text-4xl sm:text-5xl text-navy">Practical, quiet and surrounded by greenery</h2>
           <div className="mt-8 space-y-6 text-lg text-slate-600">
-            <p><strong className="text-navy">Easy access.</strong> The apartment is on a raised ground floor: a practical solution for guests with reduced mobility, pushchairs or large, heavy luggage.</p>
+            <p><strong className="text-navy">Raised ground-floor access.</strong> If you are travelling with a pushchair or have mobility requirements, please contact us before booking to confirm any steps and the access route from outside.</p>
             <p><strong className="text-navy">Windows overlooking greenery.</strong> The building is surrounded by greenery and every window has a mosquito screen, so you can let fresh air in even on summer evenings.</p>
             <p><strong className="text-navy">Comfortable temperature year-round.</strong> The central climate system is controlled from a convenient panel by the entrance and also works as a heat pump.</p>
             <p><strong className="text-navy">Fully equipped kitchen.</strong> A practical space for a relaxed breakfast or dinner after a day in Venice.</p>
