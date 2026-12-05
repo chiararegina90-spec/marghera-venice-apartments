@@ -67,7 +67,7 @@ const shared:Record<Priority2Slug,Partial<EventArticle>>={
     "fallbackImage": "/images/venezia.webp",
     "commonsQuery": "",
     "datePublished": "2026-11-16",
-    "dateModified": "2026-12-03"
+    "dateModified": "2026-12-05"
   },
   "fucina-degli-angeli-guggenheim-2026": {
     "slug": "fucina-degli-angeli-guggenheim-2026",
@@ -1039,6 +1039,34 @@ const linkLabels:Record<EventLang,Record<Priority2Slug,string[]>>={
   }
 };
 
+const infinitoVenezianoLink:Record<EventLang,{text:string;label:string}>={
+  it:{
+    text:"Dal 5 dicembre 2026 al 7 febbraio 2027, la Galleria di Piazza San Marco della Fondazione Bevilacqua La Masa ospita Infinito Veneziano, una mostra che attraversa tre secoli di pittura, da Canaletto e Guardi alle ricerche contemporanee. L'ingresso è gratuito. La mostra è visitabile da giovedì a domenica, dalle 12:00 alle 17:30, con chiusura il 25 dicembre. Fonte ufficiale: ",
+    label:"Comune di Venezia — Infinito Veneziano"
+  },
+  en:{
+    text:"From 5 December 2026 to 7 February 2027, the Fondazione Bevilacqua La Masa gallery in St Mark's Square hosts Infinito Veneziano, an exhibition exploring three centuries of painting, from Canaletto and Guardi to contemporary artistic approaches. Admission is free. The exhibition is open Thursday to Sunday, from 12:00 to 17:30, and is closed on 25 December. Official source: ",
+    label:"City of Venice — Infinito Veneziano"
+  },
+  de:{
+    text:"Vom 5. Dezember 2026 bis zum 7. Februar 2027 zeigt die Galerie der Fondazione Bevilacqua La Masa am Markusplatz die Ausstellung Infinito Veneziano. Sie widmet sich drei Jahrhunderten Malerei, von Canaletto und Guardi bis zu zeitgenössischen künstlerischen Ansätzen. Der Eintritt ist frei. Die Ausstellung ist donnerstags bis sonntags von 12:00 bis 17:30 Uhr geöffnet und bleibt am 25. Dezember geschlossen. Offizielle Quelle: ",
+    label:"Stadt Venedig — Infinito Veneziano"
+  },
+  fr:{
+    text:"Du 5 décembre 2026 au 7 février 2027, la galerie de la Fondation Bevilacqua La Masa, place Saint-Marc, accueille Infinito Veneziano, une exposition consacrée à trois siècles de peinture, de Canaletto et Guardi aux recherches artistiques contemporaines. L'entrée est gratuite. L'exposition est ouverte du jeudi au dimanche, de 12 h à 17 h 30, et fermée le 25 décembre. Source officielle : ",
+    label:"Ville de Venise — Infinito Veneziano"
+  },
+  es:{
+    text:"Del 5 de diciembre de 2026 al 7 de febrero de 2027, la galería de la Fondazione Bevilacqua La Masa, en la plaza de San Marcos, acoge Infinito Veneziano, una exposición que recorre tres siglos de pintura, desde Canaletto y Guardi hasta las propuestas artísticas contemporáneas. La entrada es gratuita. La exposición abre de jueves a domingo, de 12:00 a 17:30, y permanece cerrada el 25 de diciembre. Fuente oficial: ",
+    label:"Ayuntamiento de Venecia — Infinito Veneziano"
+  },
+  zh:{
+    text:"2026年12月5日至2027年2月7日，位于圣马可广场的贝维拉夸·拉马萨基金会画廊举办 Infinito Veneziano 展览，呈现从卡纳莱托和瓜尔迪到当代艺术探索的三个世纪的绘画发展历程。展览免费开放，开放时间为周四至周日12:00至17:30，12月25日闭馆。官方来源：",
+    label:"威尼斯市政府 — Infinito Veneziano"
+  }
+};
+const infinitoVenezianoSource='https://www.comune.venezia.it/it/content/infinito-veneziano-0';
+
 const fortunyJournalLinkIntro:Record<EventLang,string>={it:'Approfondisci: ',en:'Read more: ',de:'Mehr erfahren: ',fr:'En savoir plus : ',es:'Más información: ',zh:'详细介绍：'};
 
 export const journalPriority2Nov2026=Object.fromEntries((Object.keys(localized) as EventLang[]).map(lang=>[
@@ -1046,6 +1074,9 @@ export const journalPriority2Nov2026=Object.fromEntries((Object.keys(localized) 
   slug,{...shared[slug],...localized[lang][slug],
     relatedLinks:shared[slug].relatedLinks?.map(([label,url],i)=>[linkLabels[lang][slug][i]||label,url] as const),
     metaTitle:localized[lang][slug].metaTitle || (localized[lang][slug].title.length>74?localized[lang][slug].title.slice(0,71)+'…':localized[lang][slug].title),
-    ...(slug==='venezia-a-dicembre-2026'?{sectionLinks:[{section:2,text:fortunyJournalLinkIntro[lang],label:'Museo Fortuny',href:'/guide/musei-venezia/museo-fortuny'}]}:{})}
+    ...(slug==='venezia-a-dicembre-2026'?{sectionLinks:[
+      {section:2,text:infinitoVenezianoLink[lang].text,label:infinitoVenezianoLink[lang].label,href:infinitoVenezianoSource},
+      {section:2,text:fortunyJournalLinkIntro[lang],label:'Museo Fortuny',href:'/guide/musei-venezia/museo-fortuny'}
+    ]}:{})}
  ]))
 ])) as Record<EventLang,Record<Priority2Slug,EventArticle>>;
